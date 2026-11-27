@@ -1,0 +1,129 @@
+{
+  "selection_metric": "test Macro-F1, with CV Macro-F1 as supporting evidence",
+  "best_model": "Logistic Regression",
+  "test_size": 212,
+  "train_size": 748,
+  "class_distribution": {
+    "Moderately Suitable": 523,
+    "Suitable": 237,
+    "Not Suitable": 200
+  },
+  "comparison": [
+    {
+      "Model": "Logistic Regression",
+      "CV_Macro_F1_Mean": 0.8350792155166828,
+      "CV_Macro_F1_Std": 0.040719345780131366,
+      "Accuracy": 0.8584905660377359,
+      "Precision_Macro": 0.8426881720430108,
+      "Recall_Macro": 0.8867052487742143,
+      "Macro_F1": 0.8597631786321597,
+      "Weighted_F1": 0.8588925981486568,
+      "Train_Macro_F1": 0.8391134684554449,
+      "Training_Seconds": 0.17491070041432977
+    },
+    {
+      "Model": "Decision Tree",
+      "CV_Macro_F1_Mean": 0.8030094889474988,
+      "CV_Macro_F1_Std": 0.022467717453429598,
+      "Accuracy": 0.8160377358490566,
+      "Precision_Macro": 0.7970277487518866,
+      "Recall_Macro": 0.8431999035447312,
+      "Macro_F1": 0.814282358468405,
+      "Weighted_F1": 0.8165835627002805,
+      "Train_Macro_F1": 0.8708257905413094,
+      "Training_Seconds": 0.09384420001879334
+    },
+    {
+      "Model": "Random Forest",
+      "CV_Macro_F1_Mean": 0.8368532889901168,
+      "CV_Macro_F1_Std": 0.03587114193051958,
+      "Accuracy": 0.8537735849056604,
+      "Precision_Macro": 0.8401252761749255,
+      "Recall_Macro": 0.8638172172654931,
+      "Macro_F1": 0.8501604438446543,
+      "Weighted_F1": 0.8541057045128545,
+      "Train_Macro_F1": 0.9176231350092069,
+      "Training_Seconds": 2.18884849967435
+    },
+    {
+      "Model": "Support Vector Machine",
+      "CV_Macro_F1_Mean": 0.8361454172504195,
+      "CV_Macro_F1_Std": 0.039120374035664,
+      "Accuracy": 0.8443396226415094,
+      "Precision_Macro": 0.8332183058661684,
+      "Recall_Macro": 0.8545333976368458,
+      "Macro_F1": 0.8429168362501697,
+      "Weighted_F1": 0.8446952488461924,
+      "Train_Macro_F1": 0.8518590960573289,
+      "Training_Seconds": 0.34017219999805093
+    },
+    {
+      "Model": "Gradient Boosting",
+      "CV_Macro_F1_Mean": 0.8330298597133059,
+      "CV_Macro_F1_Std": 0.043304799038228585,
+      "Accuracy": 0.8443396226415094,
+      "Precision_Macro": 0.8600419559012865,
+      "Recall_Macro": 0.813338959890684,
+      "Macro_F1": 0.8324487241705193,
+      "Weighted_F1": 0.8427045165717832,
+      "Train_Macro_F1": 0.8695894230168619,
+      "Training_Seconds": 1.8752446002326906
+    }
+  ],
+  "confusion_matrix": [
+    [
+      42,
+      2,
+      0
+    ],
+    [
+      8,
+      93,
+      15
+    ],
+    [
+      0,
+      5,
+      47
+    ]
+  ],
+  "confusion_labels": [
+    "Not Suitable",
+    "Moderately Suitable",
+    "Suitable"
+  ],
+  "classification_report": {
+    "Not Suitable": {
+      "precision": 0.84,
+      "recall": 0.9545454545454546,
+      "f1-score": 0.8936170212765957,
+      "support": 44.0
+    },
+    "Moderately Suitable": {
+      "precision": 0.93,
+      "recall": 0.8017241379310345,
+      "f1-score": 0.8611111111111112,
+      "support": 116.0
+    },
+    "Suitable": {
+      "precision": 0.7580645161290323,
+      "recall": 0.9038461538461539,
+      "f1-score": 0.8245614035087719,
+      "support": 52.0
+    },
+    "accuracy": 0.8584905660377359,
+    "macro avg": {
+      "precision": 0.8426881720430108,
+      "recall": 0.8867052487742143,
+      "f1-score": 0.8597631786321597,
+      "support": 212.0
+    },
+    "weighted avg": {
+      "precision": 0.8691479001825928,
+      "recall": 0.8584905660377359,
+      "f1-score": 0.8588925981486568,
+      "support": 212.0
+    }
+  },
+  "synthetic_data_notice": "Simulated rubric labels are not real hiring outcomes or evidence of real-world recruitment accuracy."
+}

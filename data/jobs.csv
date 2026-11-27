@@ -1,0 +1,9 @@
+Job_ID,Job_Title,Job_Description,Required_Skills,Minimum_Experience,Preferred_Experience
+J01,Data Analyst,"Seeking a Data Analyst with experience in SQL, Python, Excel, Pandas, Statistics, Power BI. Build reliable solutions and communicate findings.",SQL;Python;Excel;Pandas;Statistics;Power BI,2,5
+J02,Business Analyst,"Seeking a Business Analyst with experience in Excel, SQL, Statistics, Power BI, Tableau. Build reliable solutions and communicate findings.",Excel;SQL;Statistics;Power BI;Tableau,2,4
+J03,Python Developer,"Seeking a Python Developer with experience in Python, Django, Flask, SQL, Git, Docker. Build reliable solutions and communicate findings.",Python;Django;Flask;SQL;Git;Docker,1,6
+J04,Machine Learning Engineer,"Seeking a Machine Learning Engineer with experience in Python, Machine Learning, Scikit-learn, Pandas, TensorFlow, SQL. Build reliable solutions and communicate findings.",Python;Machine Learning;Scikit-learn;Pandas;TensorFlow;SQL,3,5
+J05,Power BI Developer,"Seeking a Power BI Developer with experience in Power BI, SQL, Excel, Statistics, Python. Build reliable solutions and communicate findings.",Power BI;SQL;Excel;Statistics;Python,3,5
+J06,Software Developer,"Seeking a Software Developer with experience in Java, Python, SQL, Git, Docker, JavaScript. Build reliable solutions and communicate findings.",Java;Python;SQL;Git;Docker;JavaScript,2,4
+J07,BI Analyst,"Seeking a BI Analyst with experience in Power BI, Tableau, SQL, Excel, Statistics. Build reliable solutions and communicate findings.",Power BI;Tableau;SQL;Excel;Statistics,2,5
+J08,HR Analyst,"Seeking a HR Analyst with experience in Excel, Power BI, Statistics, SQL, Python. Build reliable solutions and communicate findings.",Excel;Power BI;Statistics;SQL;Python,2,4
